@@ -446,15 +446,15 @@ def nav(c):
     b.append(text(rx_ - 8, ry_ - 50, "kept", c, cls="m", size=10, fill="teal", anchor="end"))
     b.append(f'<line x1="{rx_ + 28}" y1="{ry_}" x2="{rx_ + 120}" y2="{ry_}" stroke="{c["red"]}" stroke-width="2" stroke-dasharray="5 4"/>')
     b.append(f'<path d="M{rx_ + 114},{ry_ - 6} L{rx_ + 126},{ry_ + 6} M{rx_ + 114},{ry_ + 6} L{rx_ + 126},{ry_ - 6}" stroke="{c["red"]}" stroke-width="2"/>')
-    b.append(text(rx_ + 36, ry_ + 16, "inward part removed", c, cls="m", size=10, fill="red"))
-    b.append(text(ox, gy - 14, "low TTC → cut only the component toward the obstacle", c, cls="m", size=10.5, fill="muted"))
+    b.append(text(rx_ + 36, ry_ + 16, "inward part scaled down", c, cls="m", size=10, fill="red"))
+    b.append(text(ox, gy - 14, "near: shrink the inward part · TTC too low: stop", c, cls="m", size=10.5, fill="muted"))
     return doc(
         W, H,
         "ROS 1 patrol car: mission state machine and velocity guard",
         "Start cue, go to clue, recognize (on failure shift pose and re-shoot), order tasks from the clues, navigate "
         "with move_base and TEB, check arrival by position and yaw, announce, next task or finish. A guard node between "
-        "the planner and the base estimates time to collision from LiDAR points and the footprint and removes only "
-        "the velocity component heading into the obstacle.",
+        "the planner and the base uses LiDAR points and the footprint to scale down only the velocity component "
+        "heading into a nearby obstacle, and stops translation when time to collision is too short.",
         c, "\n".join(b),
     )
 

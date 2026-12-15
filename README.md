@@ -59,13 +59,13 @@ I'm an automation undergraduate. I write the software between a plan and a movin
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/nav-dark.svg">
-  <img alt="Mission state machine: start cue, go to clue, recognize (on failure shift pose and re-shoot), order tasks from clues, navigate with move_base and TEB, check arrival by position and yaw, announce, next task or finish. A velocity guard between the planner and the base estimates time to collision from LiDAR and the footprint and removes only the velocity component toward the obstacle." src="assets/nav-light.svg">
+  <img alt="Mission state machine: start cue, go to clue, recognize (on failure shift pose and re-shoot), order tasks from clues, navigate with move_base and TEB, check arrival by position and yaw, announce, next task or finish. A velocity guard between the planner and the base uses LiDAR and the footprint to scale down only the velocity component toward a nearby obstacle, and stops translation when time to collision is too short." src="assets/nav-light.svg">
 </picture>
 
 **What I built** · ROS 1 Melodic, Python, `move_base`, TEB
 
 - **Mission state machine** that orders tasks from the recognized clues, re-shoots from a shifted pose when recognition fails, and announces only after arrival is confirmed by position and heading.
-- **Velocity guard node** between `move_base`/TEB and the base. From LiDAR points and the car's footprint it estimates time to collision and removes only the velocity component heading into an obstacle, so the car can keep moving along a wall.
+- **Velocity guard node** between `move_base`/TEB and the base. From LiDAR points and the car's footprint it computes each obstacle's clearance, closing speed and time to collision. Near an obstacle it scales down only the velocity component heading into it, so the car can keep moving along a wall; when clearance or time to collision gets too small, it stops translation.
 
 → [Full write-up (in Chinese)](https://github.com/yjr-robotics/robotics-engineering-portfolio/blob/main/projects/navigation.md)
 

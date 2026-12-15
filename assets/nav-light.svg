@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 318" width="960" height="318" role="img" aria-labelledby="t d">
-<title id="t">ROS 1 patrol car: mission state machine and velocity guard</title><desc id="d">Start cue, go to clue, recognize (on failure shift pose and re-shoot), order tasks from the clues, navigate with move_base and TEB, check arrival by position and yaw, announce, next task or finish. A guard node between the planner and the base estimates time to collision from LiDAR points and the footprint and removes only the velocity component heading into the obstacle.</desc>
+<title id="t">ROS 1 patrol car: mission state machine and velocity guard</title><desc id="d">Start cue, go to clue, recognize (on failure shift pose and re-shoot), order tasks from the clues, navigate with move_base and TEB, check arrival by position and yaw, announce, next task or finish. A guard node between the planner and the base uses LiDAR points and the footprint to scale down only the velocity component heading into a nearby obstacle, and stops translation when time to collision is too short.</desc>
 <defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#59636e"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9a6700"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8250df"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0e8a7d"/></marker></defs>
 <style>
 .s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif} .m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
@@ -45,6 +45,6 @@
 <text x="702.0" y="216.0" class="m" font-size="10" fill="#0e8a7d" text-anchor="end">kept</text>
 <line x1="738" y1="266" x2="830" y2="266" stroke="#cf222e" stroke-width="2" stroke-dasharray="5 4"/>
 <path d="M824,260 L836,272 M824,272 L836,260" stroke="#cf222e" stroke-width="2"/>
-<text x="746.0" y="282.0" class="m" font-size="10" fill="#cf222e" text-anchor="start">inward part removed</text>
-<text x="560.0" y="182.0" class="m" font-size="10.5" fill="#59636e" text-anchor="start">low TTC → cut only the component toward the obstacle</text>
+<text x="746.0" y="282.0" class="m" font-size="10" fill="#cf222e" text-anchor="start">inward part scaled down</text>
+<text x="560.0" y="182.0" class="m" font-size="10.5" fill="#59636e" text-anchor="start">near: shrink the inward part · TTC too low: stop</text>
 </svg>
