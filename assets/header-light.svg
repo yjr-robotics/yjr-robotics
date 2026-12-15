@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="t d">
+<title id="t">Humanoid software, tested on real hardware</title><desc id="d">Automation undergraduate working on Unitree G1 arm and dexterous-hand control, real-time voice interaction and ROS navigation; open to humanoid and embodied-AI internships. The plot shows the planned left-arm joint targets, arm_sdk control weight and Revo2 finger command of the G1 grasp sequence.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#59636e"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9a6700"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8250df"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0e8a7d"/></marker></defs>
+<style>
+.s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif} .m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+.draw{stroke-dasharray:1;stroke-dashoffset:0;animation:draw 2.6s cubic-bezier(.3,.7,.2,1) both}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.ph{animation:sweep 11s linear 1.2s infinite both}
+@keyframes sweep{0%{transform:translateX(0);opacity:0}4%{opacity:1}94%{opacity:1}100%{transform:translateX(420px);opacity:0}}
+.pulse{transform-origin:58px 249px;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{transform:scale(.6);opacity:.55}100%{transform:scale(1.9);opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="959" height="299" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="40.0" y="66.0" class="m" font-size="12" fill="#0e8a7d" text-anchor="start" font-weight="600" letter-spacing="1.6">HUMANOID ROBOTICS · EMBODIED AI</text>
+<text x="40.0" y="114.0" class="s" font-size="31" fill="#1f2328" text-anchor="start" font-weight="700">Humanoid software,</text>
+<text x="40.0" y="152.0" class="s" font-size="31" fill="#1f2328" text-anchor="start" font-weight="700">tested on real hardware.</text>
+<text x="40.0" y="190.0" class="s" font-size="15" fill="#59636e" text-anchor="start">Automation undergrad · Unitree G1 arm–hand control,</text>
+<text x="40.0" y="211.0" class="s" font-size="15" fill="#59636e" text-anchor="start">real-time voice interaction, ROS navigation</text>
+<rect x="40" y="234" width="366" height="30" rx="15" fill="#ffffff" stroke="#1a7f37" stroke-opacity="0.55"/><circle cx="58" cy="249" r="8" fill="#1a7f37" opacity="0.25" class="pulse"/><circle cx="58" cy="249" r="4" fill="#1a7f37"/>
+<text x="72.0" y="253.5" class="m" font-size="12" fill="#1f2328" text-anchor="start">open to humanoid / embodied-AI internships</text>
+<text x="508.0" y="50.0" class="m" font-size="11" fill="#59636e" text-anchor="start" letter-spacing="0.6">G1 LEFT ARM · PLANNED TARGETS · 50 Hz</text>
+<line x1="508" y1="64" x2="522" y2="64" stroke="#0e8a7d" stroke-width="2.4" stroke-linecap="round"/>
+<text x="528.0" y="67.5" class="m" font-size="10.5" fill="#59636e" text-anchor="start">shoulder pitch</text>
+<line x1="635.6" y1="64" x2="649.6" y2="64" stroke="#8250df" stroke-width="2.4" stroke-linecap="round"/>
+<text x="655.6" y="67.5" class="m" font-size="10.5" fill="#59636e" text-anchor="start">shoulder roll</text>
+<line x1="756.8000000000001" y1="64" x2="770.8000000000001" y2="64" stroke="#0969da" stroke-width="2.4" stroke-linecap="round"/>
+<text x="776.8" y="67.5" class="m" font-size="10.5" fill="#59636e" text-anchor="start">elbow</text>
+<rect x="699.6" y="76" width="136.3" height="158" fill="#9a6700" opacity="0.07"/>
+<line x1="508" y1="131.0" x2="928" y2="131.0" stroke="#e6eaef" stroke-width="1"/>
+<text x="932.0" y="134.5" class="m" font-size="9.5" fill="#8c959f" text-anchor="start">0</text>
+<line x1="526.4" y1="76" x2="526.4" y2="234" stroke="#d1d9e0" stroke-dasharray="2 4"/>
+<line x1="566.9" y1="76" x2="566.9" y2="234" stroke="#d1d9e0" stroke-dasharray="2 4"/>
+<text x="546.7" y="252.0" class="m" font-size="10.5" fill="#59636e" text-anchor="middle">fold</text>
+<line x1="644.3" y1="76" x2="644.3" y2="234" stroke="#d1d9e0" stroke-dasharray="2 4"/>
+<text x="605.6" y="252.0" class="m" font-size="10.5" fill="#59636e" text-anchor="middle">raise</text>
+<line x1="699.6" y1="76" x2="699.6" y2="234" stroke="#d1d9e0" stroke-dasharray="2 4"/>
+<text x="671.9" y="252.0" class="m" font-size="10.5" fill="#59636e" text-anchor="middle">reach</text>
+<line x1="835.9" y1="76" x2="835.9" y2="234" stroke="#d1d9e0" stroke-dasharray="2 4"/>
+<text x="767.7" y="252.0" class="m" font-size="10.5" fill="#59636e" text-anchor="middle">grasp</text>
+<line x1="872.7" y1="76" x2="872.7" y2="234" stroke="#d1d9e0" stroke-dasharray="2 4"/>
+<text x="854.3" y="252.0" class="m" font-size="10.5" fill="#59636e" text-anchor="middle">lift</text>
+<text x="900.4" y="252.0" class="m" font-size="10.5" fill="#59636e" text-anchor="middle">hold</text>
+<path d="M508.0,120.8 L526.4,120.8 L566.9,85.6 L644.3,156.0 L699.6,156.0 L835.9,156.0 L872.7,156.0 L928.0,156.0" fill="none" stroke="#0e8a7d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" style="animation-delay:0.00s"/>
+<path d="M508.0,126.4 L526.4,126.4 L566.9,115.2 L644.3,115.2 L699.6,123.6 L835.9,123.6 L872.7,123.6 L928.0,123.6" fill="none" stroke="#8250df" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" style="animation-delay:0.15s"/>
+<path d="M508.0,96.5 L526.4,96.5 L566.9,159.9 L644.3,159.9 L699.6,103.2 L835.9,103.2 L872.7,131.7 L928.0,131.7" fill="none" stroke="#0969da" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" style="animation-delay:0.30s"/>
+<text x="532.4" y="197.0" class="m" font-size="9.5" fill="#8c959f" text-anchor="start">arm_sdk weight</text>
+<path d="M508.0,200 L526.4,182 L928.0,182" fill="none" stroke="#8250df" stroke-width="1.8" pathLength="1" class="draw"/>
+<text x="512.0" y="224.0" class="m" font-size="9.5" fill="#8c959f" text-anchor="start">Revo2 finger cmd</text>
+<path d="M508.0,230 L734.6,230 L747.5,224.5 L780.6,224.5 L799.1,213.5 L928.0,213.5" fill="none" stroke="#9a6700" stroke-width="1.8" pathLength="1" class="draw" style="animation-delay:.3s"/>
+<g class="ph"><line x1="508" y1="74" x2="508" y2="236" stroke="#1f2328" stroke-width="1.2" opacity="0.55"/><path d="M504,72 L512,72 L508,78 z" fill="#1f2328" opacity="0.7"/></g>
+<text x="508.0" y="276.0" class="m" font-size="10" fill="#8c959f" text-anchor="start">commanded targets from my grasp controller · not logged data</text>
+</svg>
