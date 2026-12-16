@@ -9,20 +9,20 @@
 
 自动化本科生 · **人形机器人与具身智能研发实习**
 
-**[实拍](https://github.com/yjr-robotics/robotics-engineering-portfolio/blob/main/media/g1-transfer.mp4)** · [臂手代码](https://github.com/yjr-robotics/robotics-engineering-portfolio/blob/main/examples/arm_hand.md) · [语音](https://github.com/yjr-robotics/robotics-engineering-portfolio/blob/main/projects/voice.md) · [巡航](https://github.com/yjr-robotics/robotics-engineering-portfolio/blob/main/projects/navigation.md) · [作品集](https://github.com/yjr-robotics/robotics-engineering-portfolio)
+**[实拍](https://github.com/yjr-robotics/robotics-engineering-portfolio/blob/main/media/grasp.md)** · [臂手代码](https://github.com/yjr-robotics/robotics-engineering-portfolio/blob/main/examples/arm_hand.md) · [语音](https://github.com/yjr-robotics/robotics-engineering-portfolio/blob/main/projects/voice.md) · [巡航](https://github.com/yjr-robotics/robotics-engineering-portfolio/blob/main/projects/navigation.md) · [作品集](https://github.com/yjr-robotics/robotics-engineering-portfolio)
 
 ## G1 · 抓起水瓶，移到箱口松手
 
 人工按视觉提示摆瓶，左臂沿固定轨迹抓取。
 
 <p align="center">
-  <a href="https://github.com/yjr-robotics/robotics-engineering-portfolio/blob/main/media/g1-transfer.mp4"><picture>
+  <a href="https://github.com/yjr-robotics/robotics-engineering-portfolio/blob/main/media/grasp.md"><picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/held.jpg">
     <img src="assets/g1-lift.webp" width="480" alt="同一次真机实拍的第 16–24 秒，灵巧手合拢，左臂将瓶底抬离桌面。">
   </picture></a>
 </p>
 
-[48 秒实拍](https://github.com/yjr-robotics/robotics-engineering-portfolio/blob/main/media/g1-transfer.mp4) · [控制与摆位](https://github.com/yjr-robotics/robotics-engineering-portfolio/blob/main/projects/manipulation.md) · [完整时序](https://github.com/yjr-robotics/robotics-engineering-portfolio/blob/main/examples/arm_hand.md) · [源码](https://github.com/yjr-robotics/robotics-engineering-portfolio/blob/main/examples/arm_hand.py)
+[48 秒实拍](https://github.com/yjr-robotics/robotics-engineering-portfolio/blob/main/media/grasp.md) · [控制与摆位](https://github.com/yjr-robotics/robotics-engineering-portfolio/blob/main/projects/manipulation.md) · [完整时序](https://github.com/yjr-robotics/robotics-engineering-portfolio/blob/main/examples/arm_hand.md) · [源码](https://github.com/yjr-robotics/robotics-engineering-portfolio/blob/main/examples/arm_hand.py)
 
 **先合指，再抬臂。** 我用 Python 协调左臂五个关节和 Revo2 灵巧手。下图用合成指令半速回放。手型切换时，五轴保持预抓目标。
 
